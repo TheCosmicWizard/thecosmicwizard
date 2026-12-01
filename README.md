@@ -125,11 +125,18 @@ OCR pipeline that extracts name, ID number and DOB from ID card images, using Op
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TheCosmicWizard&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheCosmicWizard&layout=compact&hide_border=true" alt="Top languages"/>
+  <img src="https://img.shields.io/github/followers/TheCosmicWizard?style=for-the-badge&logo=github&label=Followers" alt="Followers"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=TheCosmicWizard&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/TheCosmicWizard" alt="Contribution graph"/>
 </p>
 
 ---
