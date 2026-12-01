@@ -2,139 +2,136 @@
        README for GitHub Portfolio of
                Atharv Kadam
 ----------------------------------------------->
+<h1 align="center">Hi, I'm Atharv Kadam 👋</h1>
+<h3 align="center">Backend & Full-Stack Developer · Java · Python · Node.js · React</h3>
 
-# Hi there, I'm **Atharv Kadam** 👋
-### MERN Stack Developer | Java Developer | B.Tech Computer Engineering @ VIIT Pune
+<p align="center">
+  B.Tech Computer Engineering @ VIIT Pune (2023–2027) · CGPA 8.52<br/>
+  I build REST APIs, role-based systems and clean, responsive UIs, and I care about tech with real-world impact.
+</p>
 
-**Pursuing B.Tech at Vishwakarma Institute of Information Technology (VIIT), Pune.**
-I'm a curious and driven **tech enthusiast** dedicated to solving real-world problems through innovative solutions. I enjoy exploring emerging technologies, with a growing interest in **UI/UX design** and **poster creation**. I love building projects that create **social impact** and I'm eager to learn, collaborate, and grow across various tech domains.
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/atharvkadam22/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://medium.com/@atharv.2285" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Medium" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/atharv_2285/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/atharvkadam22/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/atharv_2285/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://medium.com/@atharv.2285"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="mailto:atharv.2285@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
-## About Me
+## 🧑‍💻 About
 
-| Attribute       | Details                                    |
-|------------------|---------------------------------------------|
-| 🎓 **Education** | B.Tech Computer Engineering, VIIT Pune (2023–2027) |
-| 🎨 **Interests** | UI/UX design, poster creation, tech innovation |
-| 🎯 **Goals**     | Building socially impactful tech solutions |
-
----
-
-## Skills & Learning Journey
-
-**Core Skills**
-- Web Development, Data Analysis & Linux System Administration
-- Programming Languages: Python, Java, MERN Stack (HTML5, CSS3, JavaScript, Node.js/Express.js, React.js, MongoDB)
-- Tools: Git & GitHub, VS Code, Power BI, Tableau, SQL, Cisco Packet Tracer
-- Design Tools: Canva, Figma, Adobe Illustrator
-
-**Technical Interests**
-- UI/UX Design
-- Poster Creation
-- Emerging Technologies
-
-**Soft Skills**
-- Creative Design Thinking
-- Collaboration
-- Continual Learning
-
-<p align="left">
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/></a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-<a href="https://nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/></a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-<a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/></a>
-<a href="https://spring.io/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/></a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/></a>
-<a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/></a>
-</p>
+- 🎓 Computer Engineering student at **Vishwakarma Institute of Information Technology, Pune**
+- 💼 Former **Software Engineer Intern at Eduplus Campus** (Feb–May 2026), where I built full-stack features with RBAC, REST APIs and dashboards
+- 📄 Co-authored an **IEEE paper** on sustainable, energy-efficient programming
+- 🏆 Hackathon participant, **Design Co-Head at Hackathon VIIT**
+- 🌱 Currently learning: **TypeScript, Next.js, FastAPI**
+- 📍 Pune, India · Open to internships in backend / full-stack roles
 
 ---
 
-## 🚀 Projects
+## 🛠️ Tech Stack
 
-Explore the projects I've worked on that reflect my passion and dedication.
+**Languages**
 
-**[Library Management System](#)** — *Jul 2025 – Sep 2025*
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-Full-stack library management app with authentication, deployed on Render.
-`Node.js` `Express.js` `EJS` `SQLite` `bcrypt`
+**Backend**
 
-**[Blood Bank Management System](#)** — *May 2025 – Jul 2025*
+![Grails](https://img.shields.io/badge/Grails-FEB672?style=flat-square&logo=grails&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-Real-time blood availability and donor management platform.
+**Frontend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Databases**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Tools & Design**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 📦 Inventory Management System
+*Eduplus Campus internship · Feb–May 2026*
+Full-stack inventory platform with **role-based access control**, dashboard analytics and complete CRUD workflows. Grails REST APIs with GORM/MySQL persistence and a responsive Vue.js + Tailwind CSS frontend.
+`Java` `Grails` `Vue.js` `Tailwind CSS` `MySQL` `REST APIs`
+
+### 📚 Library Management System
+*Jul–Sep 2025* · [🔗 Live Demo](#REPLACE_WITH_LIVE_URL) · [💻 Code](#REPLACE_WITH_REPO_URL)
+Library app with secure **bcrypt authentication**, session-based login and full book management, deployed on Render.
+`Node.js` `Express.js` `SQLite` `EJS` `bcrypt`
+
+### 🩸 Blood Bank Management System
+*May–Jul 2025* · [💻 Code](#REPLACE_WITH_REPO_URL)
+Real-time blood availability and donor management platform with chart-based insights.
 `Node.js` `Express.js` `MongoDB` `Bootstrap` `Chart.js`
 
-**[OCR Model – Aadhaar & PAN](#)** — *Sep 2025 – Dec 2025*
-
-OCR pipeline to extract structured data from Aadhaar/PAN card images.
+### 🪪 OCR Model: Aadhaar & PAN
+*Sep–Dec 2025* · [💻 Code](https://github.com/TheCosmicWizard/OCR)
+OCR pipeline that extracts name, ID number and DOB from ID card images, using OpenCV preprocessing (deskewing, thresholding) before Tesseract.
 `Python` `Tesseract OCR` `OpenCV` `Flask`
-
-> 💡 Add repo/live-demo links in place of the `#` placeholders, and drop in thumbnails or screenshots if you'd like a more visual showcase.
 
 ---
 
 ## 📄 Research
 
-**Sustainable Programming** — IEEE PuneCon 2024
-Research on reducing energy consumption and improving code efficiency for sustainable IT systems.
+**Sustainable Programming: A New Paradigm Shift Towards Sustainable Development**
+*IEEE PuneCon 2024 (co-author)*: green computing, energy-efficient programming and the power consumption of programming languages.
 
 ---
 
-## 💼 Experience
+## 🏆 Hackathons & Leadership
 
-- **Hackathon VIIT** — Design Co-Head *(Oct 2024–Present)*
-- **CISCO Networking Academy** — Design Team Member *(Oct 2024–Nov 2025)*
-
----
-
-## 🏆 Certifications
-
-- IBM Machine Learning Specialization (Coursera) — Dec 2025
-- CCNA: Introduction to Networks (Cisco) — Dec 2025
-- Google Data Analytics (Coursera) — Nov 2025
-- Oracle Cloud Infrastructure 2025 — Oct 2025
-- Data Analytics for Lean Six Sigma (Coursera) — Oct 2025
-- Power BI Practical Course (Udemy) — Apr 2025
-- Python Bootcamp (Udemy) — Apr 2024
+- **VIT Code Verse**: finalist-round participant in the 24-hour final hackathon (AISF, Vishwakarma Institutes)
+- **Magnate'25 Startathon**: 12-hour hackathon at PICT, Pune (team Pragati)
+- **Design Co-Head**, Hackathon VIIT (Oct 2024 – Present)
+- **Design Team Member**, Cisco Networking Academy (Oct 2024 – Nov 2025)
 
 ---
 
-## 📬 Get in Touch
+## 🎓 Certifications
 
-- 📧 **Email**: [atharv.2285@gmail.com](mailto:atharv.2285@gmail.com)
-- 🎂 **Date of Birth**: August 22, 2005
-
----
-
-## Let's Connect
-
-If you'd like to collaborate or just say hi — feel free to reach out or connect via GitHub!
-
----
-
-> "I enjoy solving problems through innovation and building solutions that make a positive difference."
-> — Atharv Kadam
+- IBM Machine Learning Specialization (Coursera), Dec 2025
+- CCNA: Introduction to Networks (Cisco), Dec 2025
+- Google Data Analytics (Coursera), Nov 2025
+- Oracle Cloud Infrastructure 2025, Oct 2025
+- Data Analytics for Lean Six Sigma (Coursera), Oct 2025
+- Power BI Practical Course (Udemy), Apr 2025
+- Python Bootcamp (Udemy), Apr 2024
 
 ---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=thecosmicwizard&show_icons=true&locale=en" alt="thecosmicwizard" /></p>
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TheCosmicWizard&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheCosmicWizard&layout=compact&hide_border=true" alt="Top languages"/>
+</p>
+
+---
+
+<p align="center"><i>"I enjoy solving problems through innovation and building solutions that make a positive difference."</i></p>
