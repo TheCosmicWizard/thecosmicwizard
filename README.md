@@ -125,7 +125,7 @@ OCR pipeline that extracts name, ID number and DOB from ID card images, using Op
 
 ---
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/TheCosmicWizard?style=for-the-badge&logo=github&label=Followers" alt="Followers"/>
